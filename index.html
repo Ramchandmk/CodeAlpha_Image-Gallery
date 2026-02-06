@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Image Gallery</title>
+
+<link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+<!-- FILTER BUTTONS -->
+<div class="filters">
+  <button onclick="filterImages('all')">All</button>
+  <button onclick="filterImages('nature')">Nature</button>
+  <button onclick="filterImages('city')">City</button>
+</div>
+
+<!-- GALLERY -->
+<div class="gallery">
+  <img src="image.1.jfif" class="nature" onclick="openLightbox(0)">
+  <img src="image.2.jfif" class="nature" onclick="openLightbox(1)">
+  <img src="image 3.jfif" class="nature" onclick="openLightbox(2)">
+  <img src="images 4.jfif" class="nature" onclick="openLightbox(3)">
+  <img src="image 5.jpg" class="nature" onclick="openLightbox(4)">
+
+  <img src="city image 1.jpg" class="city" onclick="openLightbox(5)">
+  <img src="city image 2.jfif" class="city" onclick="openLightbox(6)">
+  <img src="city image 3.webp" class="city" onclick="openLightbox(7)">
+  <img src="city image 4.jpg" class="city" onclick="openLightbox(8)">
+  <img src="city image 5.jfif" class="city" onclick="openLightbox(9)">
+</div>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <div class="lightbox-content">
+    <span class="close" onclick="closeLightbox()">✖</span>
+    <button class="prev" onclick="changeImage(-1)">❮</button>
+    <img id="lightbox-img">
+    <button class="next" onclick="changeImage(1)">❯</button>
+  </div>
+</div>
+
+<div class="designed">
+  <h1><i>By Ramchand Kohli</i></h1>
+</div>
+
+<script src="./script.js"></script>
+</body>
+</html>
